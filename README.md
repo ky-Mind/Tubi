@@ -21,14 +21,9 @@
 
 ## Sekilas
 
-<table>
-  <tr>
-    <td align="center"><img src="docs/img/demo.gif" width="240" alt="Demo menggulir menu Tubi"><br><sub>Menggulir menu</sub></td>
-    <td align="center"><img src="docs/img/beranda.png" width="240" alt="Beranda Tubi"><br><sub>Beranda</sub></td>
-    <td align="center"><img src="docs/img/menu.png" width="240" alt="Daftar menu Tubi"><br><sub>Daftar menu</sub></td>
-  </tr>
-</table>
-
+<p align="center">
+  <img src="docs/img/demo.gif" width="260" alt="Demo: menggulir menu Tubi">
+</p>
 ## Fitur utama
 
 **Untuk pelanggan**
