@@ -15,6 +15,7 @@
   <img src="https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white" alt="Leaflet">
   <img src="https://img.shields.io/badge/Capacitor-119EFF?logo=capacitor&logoColor=white" alt="Capacitor">
   <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers">
+  <img src="https://img.shields.io/badge/lisensi-MIT-5c8a45" alt="MIT">
 </p>
 
 **Tubi** adalah aplikasi pesan jajanan (roti kukus, topokki, cilok, dimsum, dan lainnya) langsung dari HP. Pelanggan memesan, admin langsung melihat pesanannya, dan status pesanan berubah realtime di kedua sisi. Ada versi web (PWA) dan versi Android.
@@ -96,3 +97,7 @@ Deploy: `npm run deploy` (perintah `cf`), dengan rahasia `FIREBASE_SA` diisi di 
 ---
 
 <p align="center"><sub>Dibuat oleh <a href="https://github.com/ky-Mind">ky-Mind</a> · <a href="https://kymind.web.id">kymind.web.id</a></sub></p>
+
+## Lisensi
+
+Dirilis di bawah lisensi [MIT](LICENSE) © 2026 ky-Mind. Bebas dipakai, diubah, dan disebarkan selama tetap menyertakan pemberitahuan hak cipta ini.
